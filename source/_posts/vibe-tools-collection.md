@@ -1,6 +1,7 @@
 ---
 title: AI 编程工具收藏与对比
-category: vibe-coding
+categories:
+  - Vibe Coding 实践
 platform: vibe-cases
 tags: ["Cursor", "Claude Code", "Trae", "CodeBuddy"]
 excerpt: 收集对比主流 AI 编程工具：Cursor、Claude Code、Trae、CodeBuddy、ZCode，帮你选最合适的。

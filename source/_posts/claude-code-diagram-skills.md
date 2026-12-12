@@ -1,6 +1,7 @@
 ---
 title: 用 5 种 AI 绘图 Skill 画 Claude Code 架构图——效果对比与选型指南
-category: agent
+categories:
+  - AI 与 Agent 工程
 platform: web
 tags: ["Claude Code", "架构图", "Mermaid", "Excalidraw", "绘图工具", "AI"]
 readTime: 15分钟
@@ -35,7 +36,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 **适合**：展示组件间的调用顺序和数据流向。
 
-![Claude Code 请求处理时序图](https://soycodetrail.top/images/claude-code/claude-code-sequence.png)
+![Claude Code 请求处理时序图](/images/claude-code/claude-code-sequence.png)
 
 这张图展示了从用户输入到最终输出的完整时序，包括工具调用循环。4 个阶段用不同颜色块标注：用户输入 → 发送 AI → 工具调用循环 → 输出结果。
 
@@ -50,7 +51,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 **适合**：展示类的继承/组合/依赖关系。
 
-![Claude Code 核心类关系图](https://soycodetrail.top/images/claude-code/claude-code-classes.png)
+![Claude Code 核心类关系图](/images/claude-code/claude-code-classes.png)
 
 这张图把 Claude Code 的 13 个核心类按 4 个 namespace 分组（UserInterface / AIInference / ToolExecutor / Infrastructure），用箭头标注了组合和依赖关系。
 
@@ -65,7 +66,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 **适合**：需要高精度几何排布的技术图，支持动画展示数据流。
 
-![Claude Code 工具调用流程图](https://soycodetrail.top/images/claude-code/claude-code-tool-use.png)
+![Claude Code 工具调用流程图](/images/claude-code/claude-code-tool-use.png)
 
 这张图用 fireworks 的 Flat Icon 主题，展示了工具调用流程：用户输入 → Claude API → tool_use 路由 → 各类工具执行 → 结果回传循环。
 
@@ -80,7 +81,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 **适合**：系统/基础设施/云架构的分层拓扑图，适合做 PPT 和文档头图。
 
-![Claude Code 分层架构图](https://soycodetrail.top/images/claude-code/claude-code-architecture.png)
+![Claude Code 分层架构图](/images/claude-code/claude-code-architecture.png)
 
 这张图用深色工程风展示 Claude Code 的 5 层架构，每层用语义配色（UI 青/Service 绿/AI 紫/Tool 琥珀/Infra 灰），箭头表示控制流和数据流，包括工具结果回流和权限校验回路。
 
@@ -97,7 +98,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 这是用 Excalidraw 官方引擎渲染的**真正的手绘风**（roughness=1，57 个元素）：
 
-![Claude Code 架构图（Excalidraw 手绘风）](https://soycodetrail.top/images/claude-code/claude-code-excalidraw.png)
+![Claude Code 架构图（Excalidraw 手绘风）](/images/claude-code/claude-code-excalidraw.png)
 
 同时提供原生的 `.excalidraw` 文件（49KB），可以导入 [excalidraw.com](https://excalidraw.com) 打开手动编辑：
 

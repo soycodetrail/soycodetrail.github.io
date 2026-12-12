@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（00）：总览与阅读指南
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework"]
 readTime: 15分钟
@@ -15,7 +16,7 @@ date: 2026-08-02
 > 用途：面试讲解素材 + 对照荣耀 MagicOS Launcher 的设计差异
 > 飞书知识库：https://zcn93dhcbthz.feishu.cn/wiki/X5irwPfgjiSRdGklFBPchPo4nMh
 
-## 📚 13 大模块文档
+## 13 大模块文档
 
 | 文档 | 行数 | 核心内容 |
 |------|------|---------|
@@ -35,7 +36,7 @@ date: 2026-08-02
 
 **总计：约 23000 行，覆盖 Launcher3 全部核心模块。**
 
-## 📐 补充时序图
+## 补充时序图
 
 - [[14-应用启动与远程动效时序图]] — 点击图标 → Launcher 附带 RemoteAnimation runner → ATMS/WMS Transitions → Shell 兼容桥接 → 图标→应用窗口展开动效（aosp-r4 / Android 16，新旧 API 桥接细节已核对）
 

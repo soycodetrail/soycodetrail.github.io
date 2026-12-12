@@ -1,6 +1,7 @@
 ---
 title: Android 16 源码获取与 SystemUI 编译全流程
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "编译", "SystemUI", "Docker"]
 readTime: 18分钟

@@ -1,6 +1,7 @@
 ---
 title: 从按下开机键到桌面出现：Android 系统启动全流程深度解析（AOSP android-16.0.0_r4）
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Android", "系统启动", "init", "Zygote", "SystemServer", "Launcher", "源码"]
 readTime: 45分钟
@@ -16,17 +17,17 @@ date: 2026-08-02
 
 ## 全局视角：一张图看懂 7 个阶段
 
-![Android 系统启动架构图](https://soycodetrail.top/images/aosp-boot/aosp-boot-architecture.png)
+![Android 系统启动架构图](/images/aosp-boot/aosp-boot-architecture.png)
 
 上图是整个启动链路的分层架构。从下到上：硬件层（BootROM/Bootloader/Kernel）→ native 层（init/Zygote）→ Java 系统服务层（SystemServer/AMS/PMS/WMS）→ 应用层（Launcher）。层与层之间通过 fork 或 IPC 传递控制权。
 
 下面是完整的调用时序图，配合正文逐步阅读：
 
-![Android 系统启动时序图](https://soycodetrail.top/images/aosp-boot/aosp-boot-sequence.png)
+![Android 系统启动时序图](/images/aosp-boot/aosp-boot-sequence.png)
 
 核心类关系图（点击可放大）：
 
-![Android 启动核心类关系图](https://soycodetrail.top/images/aosp-boot/aosp-boot-classes.png)
+![Android 启动核心类关系图](/images/aosp-boot/aosp-boot-classes.png)
 
 文字版流程概览：
 

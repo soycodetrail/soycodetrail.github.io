@@ -1,28 +1,60 @@
 <section class="home">
-  <div class="home-intro">
-    <h1 class="home-title"><%= config.title %></h1>
-    <p class="home-sub"><%= config.subtitle %></p>
-    <p class="home-desc"><%= config.description %></p>
+  <div class="home-hero">
+    <div class="home-hero__main">
+      <div class="home-hero__badge">豆码涌现 BeanCode Emergence · 技术博客</div>
+      <h1 class="home-title"><%= config.title %></h1>
+      <p class="home-sub"><%= config.subtitle %></p>
+      <p class="home-desc"><%= config.description %></p>
+      <div class="home-hero__actions">
+        <a class="hero-btn hero-btn--primary" href="<%= url_for('/categories/') %>">按分类浏览文章</a>
+        <a class="hero-btn hero-btn--ghost" href="https://soycodetrail.top/curriculum" target="_blank" rel="noopener">前往豆码涌现学习站</a>
+      </div>
+    </div>
+    <img src="<%= url_for('images/author-avatar.jpg') %>" alt="<%= config.author %>" class="home-hero__avatar" width="88" height="88">
   </div>
 
+  <% if (site.categories && site.categories.length) { %>
+  <nav class="cat-bar" aria-label="文章分类导航">
+    <a class="cat-pill cat-pill--active" href="<%= url_for('/') %>">
+      <span>全部文章</span>
+      <span class="cat-pill__count"><%= site.posts.length %></span>
+    </a>
+    <% site.categories.sort('length', -1).each(function(cat){ %>
+      <a class="cat-pill" href="<%= url_for(cat.path) %>">
+        <span><%= cat.name %></span>
+        <span class="cat-pill__count"><%= cat.length %></span>
+      </a>
+    <% }) %>
+  </nav>
+  <% } %>
+
   <div class="post-list">
-    <% page.posts.each(function(post){ %>
+    <% page.posts.each(function(post){ var cat = first_category(post); %>
       <article class="post-card">
+        <div class="post-card__top">
+          <% if (cat) { %>
+            <a class="post-card__cat" href="<%= url_for(cat.path) %>"><%= cat.name %></a>
+          <% } %>
+          <span class="post-card__meta-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            <%= date(post.date, 'YYYY-MM-DD') %>
+          </span>
+          <span class="post-card__meta-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <%= post.readTime || reading_time(post.content) %>
+          </span>
+        </div>
         <h2 class="post-card__title">
           <a href="<%= url_for(post.path) %>"><%= post.title %></a>
         </h2>
-        <div class="post-card__meta">
-          <span>📅 <%= date(post.date, 'YYYY-MM-DD') %></span>
-          <% if (post.author) { %><span>✍️ <%= post.author %></span><% } %>
-          <% if (post.readTime) { %><span>⏱️ <%= post.readTime %></span><% } %>
-          <% if (post.category) { %><span>📂 <%= post.category %></span><% } %>
-        </div>
-        <p class="post-card__excerpt"><%= post.excerpt ? post.excerpt : auto_excerpt(post.content, 110) %></p>
+        <p class="post-card__excerpt"><%= post.excerpt ? post.excerpt : auto_excerpt(post.content, 120) %></p>
+        <% if (post.tags && post.tags.length) { %>
         <div class="post-card__tags">
-          <% (post.tags || []).each(function(tag){ %>
+          <% post.tags.each(function(tag){ %>
             <a class="tag" href="<%= url_for(tag.path) %>">#<%= tag.name %></a>
           <% }) %>
         </div>
+        <% } %>
       </article>
     <% }) %>
   </div>

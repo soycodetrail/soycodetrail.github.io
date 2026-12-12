@@ -1,6 +1,7 @@
 ---
 title: 2026年，零基础怎么学 AI 和编程
-category: agent
+categories:
+  - AI 与 Agent 工程
 platform: agent-prompt
 tags: ["AI", "编程", "零基础", "Python", "学习路线", "Prompt"]
 readTime: 30分钟

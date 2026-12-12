@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读：从数据加载到 UI 渲染的完整链路
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher", "源码", "Framework"]
 readTime: 20分钟

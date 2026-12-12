@@ -1,6 +1,7 @@
 ---
 title: 在 macOS 上获取 Android 16 源码：从零到 196GB 完整拉取
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "源码", "repo", "清华镜像"]
 readTime: 12分钟

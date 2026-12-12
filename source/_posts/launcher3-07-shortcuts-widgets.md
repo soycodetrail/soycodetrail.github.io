@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（07）：快捷方式与小组件
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework", "Shortcut", "Widget"]
 readTime: 29分钟

@@ -1,0 +1,22 @@
+<section class="taxonomy">
+  <h1 class="page-title">文章分类</h1>
+  <p class="taxonomy-sub">共 <%= site.categories.length %> 个专题分类，收录 <%= site.posts.length %> 篇实战技术文章</p>
+  <div class="cat-grid">
+    <% site.categories.sort('length', -1).each(function(cat){ %>
+      <article class="cat-card">
+        <div class="cat-card__head">
+          <h2><a href="<%= url_for(cat.path) %>"><%= cat.name %></a></h2>
+          <span class="cat-card__count"><%= cat.length %> 篇</span>
+        </div>
+        <ul class="cat-card__list">
+          <% cat.posts.sort('date', -1).limit(5).each(function(post){ %>
+            <li>
+              <a href="<%= url_for(post.path) %>"><%= post.title %></a>
+            </li>
+          <% }) %>
+        </ul>
+        <a class="cat-card__more" href="<%= url_for(cat.path) %>">查看该分类全部 <%= cat.length %> 篇文章 →</a>
+      </article>
+    <% }) %>
+  </div>
+</section>

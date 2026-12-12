@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（12）：图标与通知系统
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework"]
 readTime: 26分钟

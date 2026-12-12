@@ -1,6 +1,7 @@
 ---
 title: 拾错本 - AI 智能错题本 App
-category: vibe-coding
+categories:
+  - Vibe Coding 实践
 platform: vibe-works
 tags: ["Flutter", "Dart", "GLM-4V"]
 excerpt: 拍照采集错题，AI 自动识别题目内容和科目，支持举一反三、试卷组卷、PDF 打印导出。

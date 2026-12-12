@@ -1,6 +1,7 @@
 ---
 title: 大模型 Agent 开发实战：让 AI 真正干活的技术栈
-category: agent
+categories:
+  - AI 与 Agent 工程
 platform: agent-llm
 tags: ["LLM", "Agent", "MCP", "Claude", "GLM"]
 readTime: 18分钟

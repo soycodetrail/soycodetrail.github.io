@@ -1,6 +1,7 @@
 ---
 title: 一套 Flutter 代码发布到全平台：从拍照 App 到多端发布的完整实战
-category: client
+categories:
+  - 全栈与跨端开发
 platform: flutter
 tags: ["Flutter", "多平台", "发布", "CI/CD", "实战"]
 readTime: 25分钟

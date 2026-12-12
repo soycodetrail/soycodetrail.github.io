@@ -1,6 +1,7 @@
 ---
 title: AOSP 源码阅读环境配置：Android Studio 跳转 + VSCode clangd 双工具链
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Android Studio", "VSCode", "clangd", "源码"]
 readTime: 20分钟

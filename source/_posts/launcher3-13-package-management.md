@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（13）：包管理与安装
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework"]
 readTime: 21分钟

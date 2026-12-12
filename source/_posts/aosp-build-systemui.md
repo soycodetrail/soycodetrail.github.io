@@ -1,6 +1,7 @@
 ---
 title: 在 Apple Silicon Mac 上编译 AOSP SystemUI：59 分钟从零到 APK
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "编译", "SystemUI", "Docker"]
 readTime: 15分钟

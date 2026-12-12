@@ -1,6 +1,7 @@
 ---
 title: 个人技术博客网站
-category: vibe-coding
+categories:
+  - Vibe Coding 实践
 platform: vibe-works
 tags: ["Vue3", "Supabase", "Nginx"]
 excerpt: Vue3 + Supabase + Nginx 全栈搭建的个人技术博客，支持 Markdown 发布、多分类管理。

@@ -1,6 +1,7 @@
 ---
 title: Java 后端开发入门：从 Spring Boot 到微服务架构
-category: backend
+categories:
+  - 全栈与跨端开发
 platform: backend-java
 tags: ["Java", "Spring Boot", "后端", "微服务"]
 readTime: 15分钟

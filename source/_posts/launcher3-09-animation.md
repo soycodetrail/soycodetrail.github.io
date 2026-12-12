@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（09）：动画系统
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework", "Animation"]
 readTime: 23分钟

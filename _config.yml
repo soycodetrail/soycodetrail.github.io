@@ -1,9 +1,9 @@
 # ============================================================
-# Hexo 配置 —— 豆奶与程序猫的技术博客
+# Hexo 配置 —— 豆奶与程序猫的技术博客（豆码涌现 BeanCode Emergence）
 # ============================================================
 title: 豆奶与程序猫的技术博客
-subtitle: Android / Flutter / Vue / AI 实战笔记
-description: 豆奶与程序猫的技术博客，分享 Android 系统开发、Flutter、Vue、AI 编程等实战经验与学习路线。微信 Yishisiweikongjian，小红书 豆奶与程序猫。
+subtitle: 豆码涌现 BeanCode Emergence · 技术实战与 AI 工程笔记
+description: 豆码涌现工作室主理人「豆奶与程序猫」的技术博客，聚焦 AOSP 与系统源码、AI 与 Agent 工程、全栈跨端开发与 Vibe Coding 实践。微信 beancode2665，小红书 豆奶与程序猫。
 author: 豆奶与程序猫
 language: zh-CN
 timezone: Asia/Shanghai

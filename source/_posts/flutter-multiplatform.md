@@ -1,6 +1,7 @@
 ---
 title: Flutter 多端开发实战：一套代码怎么编译发布到 Android / iOS / macOS / Windows / Linux / Web
-category: client
+categories:
+  - 全栈与跨端开发
 platform: flutter
 tags: ["Flutter", "多平台", "编译", "发布", "CI/CD"]
 readTime: 18分钟

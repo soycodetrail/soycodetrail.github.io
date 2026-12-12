@@ -1,6 +1,7 @@
 ---
 title: 一台服务器搭起个人技术博客：Vue3 + Supabase + Nginx 全栈实战
-category: client
+categories:
+  - 全栈与跨端开发
 platform: web
 tags: ["Vue3", "Nginx", "Supabase", "部署", "全栈"]
 readTime: 20分钟
@@ -307,7 +308,7 @@ ssh my-server "sudo rm -rf /var/www/my-blog/dist.bak && \
   sudo chown -R www-data:www-data /var/www/my-blog/dist && \
   sudo systemctl reload nginx && \
   rm -rf /tmp/blog-dist"
-echo "✅ 部署完成"
+echo "部署完成"
 ```
 
 之后改完代码跑一下 `./deploy.sh` 就行。

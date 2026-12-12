@@ -1,6 +1,7 @@
 ---
 title: Launcher3 源码精读（14）：应用启动与远程动效时序图
-category: client
+categories:
+  - AOSP 与系统源码
 platform: android
 tags: ["AOSP", "Launcher3", "源码", "Framework", "RemoteAnimation", "时序图"]
 readTime: 15分钟

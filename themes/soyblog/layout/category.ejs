@@ -1,5 +1,8 @@
 <section class="taxonomy">
-  <h1 class="page-title"><%= page.title %></h1>
+  <div class="taxonomy-head">
+    <h1 class="page-title"><%= page.category || page.title %></h1>
+    <a class="taxonomy-back" href="<%= url_for('/categories/') %>">全部分类</a>
+  </div>
   <% page.posts.each(function(post){ %>
     <article class="archive-item">
       <time class="archive-item__date"><%= date(post.date, 'YYYY-MM-DD') %></time>

@@ -1,16 +1,30 @@
 <%
 var editUrl = 'https://github.com/' + config.github_repo + '/blob/' + config.source_branch + '/' + page.source;
+var cat = first_category(page);
 %>
 <div class="post-layout">
   <div class="post-main">
     <article class="post">
       <header class="post-header">
+        <% if (cat) { %>
+          <a class="post-cat-badge" href="<%= url_for(cat.path) %>"><%= cat.name %></a>
+        <% } %>
         <h1 class="post-title"><%= page.title %></h1>
         <div class="post-meta">
-          <span>📅 <%= date(page.date, 'YYYY-MM-DD') %></span>
-          <% if (page.author) { %><span>✍️ <%= page.author %></span><% } %>
-          <% if (page.readTime) { %><span>⏱️ <%= page.readTime %></span><% } %>
-          <% if (page.category) { %><span>📂 <%= page.category %></span><% } %>
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            <%= date(page.date, 'YYYY-MM-DD') %>
+          </span>
+          <% if (page.author) { %>
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <%= page.author %>
+          </span>
+          <% } %>
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <%= page.readTime || reading_time(page.content) %>
+          </span>
         </div>
         <div class="post-tags">
           <% (page.tags || []).each(function(tag){ %>
@@ -24,31 +38,37 @@ var editUrl = 'https://github.com/' + config.github_repo + '/blob/' + config.sou
       </div>
     </article>
 
-    <!-- ===== 涨粉社交区块：每篇文章末尾自动注入 ===== -->
+    <!-- ===== 豆码涌现 / 关注交流卡片 ===== -->
     <section class="follow-card">
-      <h3 class="follow-title">📬 喜欢这篇文章？关注我，获取更多技术干货</h3>
+      <h3 class="follow-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>喜欢这篇文章？欢迎与「豆奶与程序猫」交流</span>
+      </h3>
       <div class="follow-grid">
         <div class="follow-block">
           <img src="<%= url_for('images/wechat-qrcode.jpeg') %>" alt="微信二维码" class="follow-qr">
           <div class="follow-text">
-            <p class="follow-name">💬 微信：Yishisiweikongjian</p>
+            <p class="follow-name">微信：beancode2665</p>
             <p class="follow-tip">扫码或搜索微信号添加，备注「学习」更快通过</p>
           </div>
         </div>
         <div class="follow-block">
           <div class="follow-text">
-            <p class="follow-name">📕 小红书：豆奶与程序猫</p>
-            <p class="follow-tip">搜索「豆奶与程序猫」关注，私信“邀请码”领学习资源</p>
-            <a class="follow-btn" href="https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB" target="_blank" rel="noopener">前往小红书关注 →</a>
+            <p class="follow-name">豆码涌现学习站 & 小红书</p>
+            <p class="follow-tip">系统课程招生、免费能力测评与开源 AI 工具库</p>
+            <div class="follow-actions">
+              <a class="follow-btn" href="https://soycodetrail.top/curriculum" target="_blank" rel="noopener">豆码涌现学习站</a>
+              <a class="follow-btn follow-btn--ghost" href="https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB&source=web_search_result_notes" target="_blank" rel="noopener">小红书关注</a>
+            </div>
           </div>
         </div>
       </div>
-      <p class="follow-email">📧 合作 / 交流：1019296134@qq.com</p>
+      <p class="follow-email">合作 / 交流邮箱：1019296134@qq.com</p>
     </section>
 
     <!-- ===== 社交分享按钮 ===== -->
     <div class="post-share">
-      <span class="share-label">🔗 分享：</span>
+      <span class="share-label">分享文章：</span>
       <button class="share-btn" data-share="weibo">微博</button>
       <button class="share-btn" data-share="qq">QQ</button>
       <button class="share-btn" data-share="xhs">小红书</button>
@@ -60,11 +80,11 @@ var editUrl = 'https://github.com/' + config.github_repo + '/blob/' + config.sou
       <% if (page.next) { %><a class="post-nav__next" href="<%= url_for(page.next.path) %>"><%= page.next.title %> →</a><% } %>
     </nav>
 
-    <p class="post-edit"><a href="<%= editUrl %>" target="_blank" rel="noopener">✏️ 在 GitHub 上编辑此页</a></p>
+    <p class="post-edit"><a href="<%= editUrl %>" target="_blank" rel="noopener">在 GitHub 上编辑此页</a></p>
   </div>
 
   <aside class="post-toc">
-    <button class="toc-toggle" id="toc-toggle">📑 目录</button>
+    <button class="toc-toggle" id="toc-toggle">文章目录</button>
     <nav id="toc-list"></nav>
   </aside>
 </div>
