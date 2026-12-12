@@ -8,7 +8,6 @@
   function applyTheme(t) {
     root.setAttribute('data-theme', t);
     if (hljsDark) hljsDark.disabled = (t !== 'dark');
-    if (themeToggle) themeToggle.textContent = (t === 'dark') ? '☀️' : '🌙';
   }
   var saved = localStorage.getItem('theme');
   var initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -180,8 +179,28 @@
   if (searchToggle) searchToggle.addEventListener('click', openSearch);
   if (searchModal) searchModal.addEventListener('click', function (e) { if (e.target === searchModal) closeSearch(); });
   if (searchInput) searchInput.addEventListener('input', function () { doSearch(this.value); });
+  /* ---------- 图片灯箱放大 ---------- */
+  var lightbox = document.getElementById('img-lightbox');
+  var lightboxTarget = document.getElementById('img-lightbox-target');
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    if (lightboxTarget) lightboxTarget.src = '';
+  }
+  if (lightbox && lightboxTarget) {
+    document.querySelectorAll('.post-content img').forEach(function (img) {
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', function () {
+        lightboxTarget.src = img.currentSrc || img.src;
+        lightboxTarget.alt = img.alt || '';
+        lightbox.hidden = false;
+      });
+    });
+    lightbox.addEventListener('click', closeLightbox);
+  }
+
   document.addEventListener('keydown', function (e) {
     if (e.key === '/' && document.activeElement !== searchInput) { e.preventDefault(); openSearch(); }
-    if (e.key === 'Escape') { closeSearch(); if (siteNav) siteNav.classList.remove('open'); }
+    if (e.key === 'Escape') { closeSearch(); closeLightbox(); if (siteNav) siteNav.classList.remove('open'); }
   });
 })();
