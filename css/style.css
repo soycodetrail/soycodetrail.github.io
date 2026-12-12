@@ -233,10 +233,25 @@ a:hover { text-decoration: underline; }
 }
 .post-content pre {
   position: relative; background: var(--code-bg); padding: 16px; border-radius: 12px;
-  overflow: auto; border: 1px solid var(--border);
+  overflow: auto; border: 1px solid var(--border); max-width: 100%;
 }
-.post-content pre code { background: none; padding: 0; font-size: 14px; line-height: 1.6; }
-.post-content table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 14.5px; }
+.post-content pre code { background: none; padding: 0; font-size: 13.5px; line-height: 1.6; }
+.post-content figure.highlight {
+  position: relative; margin: 1.2em 0; max-width: 100%; overflow-x: auto;
+  background: var(--code-bg); border: 1px solid var(--border); border-radius: 12px;
+}
+.post-content figure.highlight table { width: 100%; margin: 0; border-collapse: collapse; border: none; }
+.post-content figure.highlight td { border: none; padding: 0; vertical-align: top; }
+.post-content figure.highlight td.gutter {
+  width: 1%; user-select: none; color: var(--text-soft); opacity: 0.65;
+  border-right: 1px solid var(--border); padding: 14px 10px 14px 12px; text-align: right;
+}
+.post-content figure.highlight td.code { padding: 14px 16px; }
+.post-content figure.highlight pre {
+  margin: 0; padding: 0; border: none; background: transparent; border-radius: 0; overflow: visible;
+}
+.table-scroll { max-width: 100%; overflow-x: auto; margin: 1em 0; }
+.post-content table { border-collapse: collapse; width: 100%; margin: 0; font-size: 14.5px; }
 .post-content th, .post-content td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
 .post-content th { background: var(--bg-soft); }
 .post-content ul, .post-content ol { padding-left: 1.4em; }
@@ -286,10 +301,27 @@ a:hover { text-decoration: underline; }
 }
 
 /* ===== 分页 & 页脚 ===== */
-.paginator { display: flex; justify-content: center; gap: 10px; margin: 30px 0 0; }
-.paginator a, .paginator span { padding: 6px 14px; border: 1px solid var(--border); border-radius: 8px; color: var(--text-soft); background: var(--surface); }
-.paginator a:hover { border-color: var(--brand); color: var(--brand); text-decoration: none; }
-.paginator .current { background: var(--brand); color: var(--bg); border-color: var(--brand); }
+.paginator {
+  display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+  gap: 8px; margin: 32px 0 0;
+}
+.paginator .page-number,
+.paginator .extend {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 38px; height: 38px; padding: 0 13px;
+  border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface); color: var(--text-soft);
+  font-size: 14px; font-weight: 500; transition: all .15s;
+}
+.paginator a.page-number:hover,
+.paginator a.extend:hover {
+  border-color: var(--brand); color: var(--brand); text-decoration: none;
+  transform: translateY(-1px);
+}
+.paginator .page-number.current {
+  background: var(--brand); color: var(--bg); border-color: var(--brand); font-weight: 700;
+}
+.paginator .space { color: var(--text-soft); padding: 0 4px; }
 
 .site-footer { border-top: 1px solid var(--border); background: var(--bg-soft); padding: 24px 20px; margin-top: 40px; }
 .site-footer p { margin: 4px 0; color: var(--text-soft); font-size: 13.5px; text-align: center; }
@@ -310,7 +342,8 @@ a:hover { text-decoration: underline; }
 
 /* ===== 文章布局：正文 + 右侧 TOC ===== */
 .post-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 44px; align-items: start; max-width: 1100px; margin: 0 auto; }
-.post-main { min-width: 0; }
+.post-main { min-width: 0; overflow-x: hidden; }
+.post-content { font-size: 16px; min-width: 0; overflow-wrap: break-word; }
 .post-toc { position: sticky; top: 82px; max-height: calc(100vh - 104px); overflow: auto; border-left: 1px solid var(--border); padding-left: 16px; font-size: 13.5px; }
 .post-toc .toc-toggle { display: none; }
 .toc { list-style: none; margin: 0; padding: 0; }
@@ -321,11 +354,14 @@ a:hover { text-decoration: underline; }
 .toc a.active { font-weight: 600; border-left: 2px solid var(--brand); padding-left: 8px; margin-left: -10px; }
 
 .copy-btn {
-  position: absolute; top: 8px; right: 8px; background: var(--surface); border: 1px solid var(--border);
-  color: var(--text-soft); font-size: 12px; padding: 3px 9px; border-radius: 6px; cursor: pointer;
+  position: absolute; top: 10px; right: 10px; z-index: 2;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text-soft); font-size: 12px; padding: 4px 10px; border-radius: 6px; cursor: pointer;
   opacity: 0; transition: opacity .15s;
 }
-.post-content pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
+.post-content figure.highlight:hover .copy-btn,
+.post-content pre:hover .copy-btn,
+.copy-btn:focus { opacity: 1; }
 
 .post-share { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 22px 0 0; }
 .share-label { color: var(--text-soft); font-size: 14px; }
