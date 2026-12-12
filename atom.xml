@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>豆奶与程序猫的技术博客</title>
   
-  <subtitle>豆码涌现 BeanCode Emergence · 技术实战与 AI 工程笔记</subtitle>
+  <subtitle>豆码涌现 BeanCode Emergence · AI 教育（编程 / 创作 / 办公 / 素养）与技术实战笔记</subtitle>
   <link href="https://soycodetrail.github.io/atom.xml" rel="self"/>
   
   <link href="https://soycodetrail.github.io/"/>
