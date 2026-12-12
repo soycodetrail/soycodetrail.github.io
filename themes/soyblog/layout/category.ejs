@@ -9,5 +9,7 @@
       <a class="archive-item__title" href="<%= url_for(post.path) %>"><%= post.title %></a>
     </article>
   <% }) %>
-  <%- paginator() %>
+  <nav class="paginator" aria-label="分页导航">
+    <%- paginator({ prev_text: '上一页', next_text: '下一页' }) %>
+  </nav>
 </section>

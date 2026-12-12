@@ -39,20 +39,28 @@
   var siteNav = document.getElementById('site-nav');
   if (navToggle && siteNav) navToggle.addEventListener('click', function () { siteNav.classList.toggle('open'); });
 
-  /* ---------- 代码复制按钮 ---------- */
-  document.querySelectorAll('.post-content pre').forEach(function (pre) {
+  /* ---------- 代码复制按钮 + 宽表格滚动包裹 ---------- */
+  document.querySelectorAll('.post-content figure.highlight').forEach(function (fig) {
     var btn = document.createElement('button');
     btn.className = 'copy-btn';
     btn.type = 'button';
     btn.textContent = '复制';
     btn.addEventListener('click', function () {
-      var code = pre.querySelector('code') ? pre.querySelector('code').innerText : pre.innerText;
+      var codeEl = fig.querySelector('td.code pre') || fig.querySelector('pre');
+      var code = codeEl ? codeEl.innerText : '';
       navigator.clipboard.writeText(code).then(function () {
         btn.textContent = '已复制';
         setTimeout(function () { btn.textContent = '复制'; }, 1500);
       });
     });
-    pre.appendChild(btn);
+    fig.appendChild(btn);
+  });
+
+  document.querySelectorAll('.post-content > table').forEach(function (tbl) {
+    var wrap = document.createElement('div');
+    wrap.className = 'table-scroll';
+    tbl.parentNode.insertBefore(wrap, tbl);
+    wrap.appendChild(tbl);
   });
 
   /* ---------- 文章目录 TOC + 滚动高亮 ---------- */
