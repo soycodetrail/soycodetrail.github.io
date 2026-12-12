@@ -1,6 +1,6 @@
 # 豆奶与程序猫 · 技术博客
 
-> Android 系统开发 / Flutter / Vue / AI 编程的实战笔记与学习路线。
+> 豆码涌现（BeanCode Emergence）AI 教育生态 · Android 系统开发 / Flutter / Vue / AI 编程与实战笔记。
 
 🌐 **在线访问**：https://soycodetrail.github.io
 
@@ -12,7 +12,7 @@
 
 | 平台 | 账号 / 方式 |
 |------|------------|
-| 💬 **微信** | `Yishisiweikongjian`（扫码或搜索添加，备注「学习」更快通过） |
+| 💬 **微信** | `beancode2665`（扫码或搜索添加，备注「学习」更快通过） |
 | 📕 **小红书** | [豆奶与程序猫](https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB)（搜索关注，私信“邀请码”领取学习资源） |
 | 📧 **邮箱** | 1019296134@qq.com |
 | 💻 **GitHub** | [@soycodetrail](https://github.com/soycodetrail) |
