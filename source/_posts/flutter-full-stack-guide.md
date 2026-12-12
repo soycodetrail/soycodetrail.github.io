@@ -54,10 +54,10 @@ flutter doctor
 ```
 
 需要全绿（或至少 Android 和 Web 绿）：
-- Flutter SDK ✅
-- Android SDK ✅（装 Android Studio 自带）
-- Chrome（Web 构建用）✅
-- Xcode（iOS/macOS 构建，只 Mac 需要）✅
+- Flutter SDK 支持
+- Android SDK 支持（装 Android Studio 自带）
+- Chrome（Web 构建用）支持
+- Xcode（iOS/macOS 构建，只 Mac 需要）支持
 
 ### 代理问题
 

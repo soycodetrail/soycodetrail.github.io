@@ -3,6 +3,12 @@ function stripHtml(html) {
   if (!html) return '';
   return String(html)
     .replace(/<[^>]+>/g, ' ')
+    .replace(/&#x2F;|&x2F;/gi, '/')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
     .replace(/[#*>`_~]/g, '')
     .replace(/\s+/g, ' ')
     .trim();

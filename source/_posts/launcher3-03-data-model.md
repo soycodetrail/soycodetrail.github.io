@@ -498,22 +498,22 @@ public boolean isPredictedItem(){ return container == CONTAINER_HOTSEAT_PREDICTI
 
 | 常量 | 值 | 含义 | 持久化到 DB |
 |------|----|------|-------------|
-| `CONTAINER_DESKTOP` | **-100** | 桌面工作区 | ✅ |
-| `CONTAINER_HOTSEAT` | **-101** | 底部 Dock 栏 | ✅ |
-| `CONTAINER_ALL_APPS_PREDICTION` | -102 | AllApps 预测区 | ❌（运行时） |
-| `CONTAINER_HOTSEAT_PREDICTION` | -103 | Hotseat 预测区 | ❌ |
-| `CONTAINER_ALL_APPS` | -104 | AllApps 列表 | ❌（不入 Favorites） |
-| `CONTAINER_WIDGETS_TRAY` | -105 | 小组件选择器托盘 | ❌ |
-| `CONTAINER_SHORTCUTS` | -107 | 快捷方式弹出层 | ❌ |
-| `CONTAINER_SETTINGS` | -108 | 设置入口 | ❌ |
-| `CONTAINER_TASKSWITCHER` | -109 | 任务切换器 | ❌ |
-| `CONTAINER_PRIVATESPACE` | -110 | 私密空间 | ❌ |
-| `CONTAINER_WIDGETS_PREDICTION` | -111 | 小组件预测 | ❌ |
-| `CONTAINER_BOTTOM_WIDGETS_TRAY` | -112 | 底部组件托盘 | ❌ |
-| `CONTAINER_PIN_WIDGETS` | -113 | Pin Widget | ❌ |
-| `CONTAINER_WALLPAPERS` | -114 | 壁纸入口 | ❌ |
+| `CONTAINER_DESKTOP` | **-100** | 桌面工作区 | 支持 |
+| `CONTAINER_HOTSEAT` | **-101** | 底部 Dock 栏 | 支持 |
+| `CONTAINER_ALL_APPS_PREDICTION` | -102 | AllApps 预测区 | 不支持（运行时） |
+| `CONTAINER_HOTSEAT_PREDICTION` | -103 | Hotseat 预测区 | 不支持 |
+| `CONTAINER_ALL_APPS` | -104 | AllApps 列表 | 不支持（不入 Favorites） |
+| `CONTAINER_WIDGETS_TRAY` | -105 | 小组件选择器托盘 | 不支持 |
+| `CONTAINER_SHORTCUTS` | -107 | 快捷方式弹出层 | 不支持 |
+| `CONTAINER_SETTINGS` | -108 | 设置入口 | 不支持 |
+| `CONTAINER_TASKSWITCHER` | -109 | 任务切换器 | 不支持 |
+| `CONTAINER_PRIVATESPACE` | -110 | 私密空间 | 不支持 |
+| `CONTAINER_WIDGETS_PREDICTION` | -111 | 小组件预测 | 不支持 |
+| `CONTAINER_BOTTOM_WIDGETS_TRAY` | -112 | 底部组件托盘 | 不支持 |
+| `CONTAINER_PIN_WIDGETS` | -113 | Pin Widget | 不支持 |
+| `CONTAINER_WALLPAPERS` | -114 | 壁纸入口 | 不支持 |
 | `CONTAINER_UNKNOWN` | -1 | 未知 | — |
-| **文件夹 / 应用对 id** | **> 0** | container 是正数时，该项在 id 等于该正数的文件夹/应用对内 | ✅ |
+| **文件夹 / 应用对 id** | **> 0** | container 是正数时，该项在 id 等于该正数的文件夹/应用对内 | 支持 |
 
 判断逻辑（必须记牢）：
 

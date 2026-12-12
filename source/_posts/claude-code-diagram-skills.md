@@ -102,7 +102,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 同时提供原生的 `.excalidraw` 文件（49KB），可以导入 [excalidraw.com](https://excalidraw.com) 打开手动编辑：
 
-[下载 .excalidraw 文件](https://soycodetrail.top/images/claude-code/claude-code-excalidraw.excalidraw)
+[下载 .excalidraw 文件](/images/claude-code/claude-code-excalidraw.excalidraw)
 
 **优点**：唯一可以后续手动编辑的格式。手绘风格适合教学和轻场景。图表类型覆盖最广（流程/关系/思维导图/架构/泳道/类图/时序/ER）。
 **缺点**：不能直接嵌入网页，用户需要下载后到 excalidraw.com 打开。
@@ -114,10 +114,10 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 | Skill | 输出格式 | 风格 | 最佳场景 | 可编辑 | 动效 |
 |---|---|---|---|---|---|
 | interactive-sequence | HTML + MD | Mermaid 蓝灰 | 时序调用链 | 改 Mermaid 源码 | 逐步回放 |
-| interactive-class | HTML + MD | Mermaid UML | 类关系图 | 改 Mermaid 源码 | ❌ |
+| interactive-class | HTML + MD | Mermaid UML | 类关系图 | 改 Mermaid 源码 | 不支持 |
 | fireworks-tech-graph | SVG + PNG + HTML | 几何科技风 | 精确技术示意图 | 改 JSON | GIF 动效 |
-| architecture-diagram | HTML（内联 SVG） | 深色工程风 | 分层架构拓扑 | 改 SVG | ❌ |
-| excalidraw | .excalidraw JSON | 手绘风 | 教学/博客/草稿 | Excalidraw 编辑器 | ❌ |
+| architecture-diagram | HTML（内联 SVG） | 深色工程风 | 分层架构拓扑 | 改 SVG | 不支持 |
+| excalidraw | .excalidraw JSON | 手绘风 | 教学/博客/草稿 | Excalidraw 编辑器 | 不支持 |
 
 ## 选型建议
 
@@ -132,7 +132,7 @@ Claude Code 是 Anthropic 出的 AI 编程助手，运行在终端里。它的�
 
 除了 PNG 图片，时序图和类图还有交互式 HTML 版本（支持 5 主题切换、pan/zoom、搜索、回放）：
 
-- [时序图 HTML](https://soycodetrail.top/images/claude-code/claude-code-sequence.html)
-- [类图 HTML](https://soycodetrail.top/images/claude-code/claude-code-classes.html)
+- [时序图 HTML](/images/claude-code/claude-code-sequence.html)
+- [类图 HTML](/images/claude-code/claude-code-classes.html)
 
 下载到本地用浏览器打开即可体验全部交互功能。
