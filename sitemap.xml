@@ -2,6 +2,60 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://soycodetrail.github.io/2026/07/28/flutter-full-stack-guide/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-03-data-model/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/2026/08/03/claude-code-diagram-skills/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/images/claude-code/claude-code-architecture.html</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/images/claude-code/claude-code-classes.html</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/images/claude-code/claude-code-sequence.html</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://soycodetrail.github.io/categories/index.html</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -38,6 +92,15 @@
   </url>
   
   <url>
+    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-14-launch-animation/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://soycodetrail.github.io/2026/08/02/launcher3-13-package-management/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -48,15 +111,6 @@
   
   <url>
     <loc>https://soycodetrail.github.io/2026/07/28/launcher3-architecture/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-14-launch-animation/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -101,7 +155,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-10-touch-gesture/</loc>
+    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-09-animation/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -110,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-09-animation/</loc>
+    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-10-touch-gesture/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -173,25 +227,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/08/02/launcher3-03-data-model/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://soycodetrail.github.io/2026/08/02/launcher3-01-architecture/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/2026/07/28/flutter-full-stack-guide/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -227,7 +263,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/07/28/aosp-read-source/</loc>
+    <loc>https://soycodetrail.github.io/2026/07/28/aosp-source-and-build/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -236,7 +272,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/07/28/aosp-source-and-build/</loc>
+    <loc>https://soycodetrail.github.io/2026/07/28/aosp-read-source/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -254,7 +290,7 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/2026/08/03/claude-code-diagram-skills/</loc>
+    <loc>https://soycodetrail.github.io/2026/07/28/aosp-build-systemui/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -264,15 +300,6 @@
   
   <url>
     <loc>https://soycodetrail.github.io/2026/08/02/aosp-boot-to-launcher/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/2026/07/28/aosp-build-systemui/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -366,6 +393,27 @@
   </url>
   
   <url>
+    <loc>https://soycodetrail.github.io/tags/%E7%BC%96%E8%AF%91/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/SystemUI/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/Docker/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://soycodetrail.github.io/tags/Android/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -415,27 +463,6 @@
   </url>
   
   <url>
-    <loc>https://soycodetrail.github.io/tags/%E7%BC%96%E8%AF%91/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/SystemUI/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Docker/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://soycodetrail.github.io/tags/repo/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -444,62 +471,6 @@
   
   <url>
     <loc>https://soycodetrail.github.io/tags/%E6%B8%85%E5%8D%8E%E9%95%9C%E5%83%8F/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Android-Studio/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/VSCode/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/clangd/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Vue3/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Nginx/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Supabase/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/%E9%83%A8%E7%BD%B2/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/%E5%85%A8%E6%A0%88/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -576,6 +547,62 @@
   </url>
   
   <url>
+    <loc>https://soycodetrail.github.io/tags/Android-Studio/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/VSCode/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/clangd/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/Vue3/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/Nginx/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/Supabase/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/%E9%83%A8%E7%BD%B2/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://soycodetrail.github.io/tags/%E5%85%A8%E6%A0%88/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://soycodetrail.github.io/tags/Java/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -639,6 +666,13 @@
   </url>
   
   <url>
+    <loc>https://soycodetrail.github.io/tags/Animation/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://soycodetrail.github.io/tags/Touch/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -647,13 +681,6 @@
   
   <url>
     <loc>https://soycodetrail.github.io/tags/Gesture/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://soycodetrail.github.io/tags/Animation/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
